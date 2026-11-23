@@ -1,0 +1,158 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ResourceSectionNav from "../../components/ResourceSectionNav.astro";
+import Timeline from "../../components/Timeline.astro";
+import TimelineItem from "../../components/TimelineItem.astro";
+---
+
+<BaseLayout
+  title="El tabú de la muerte: una línea del tiempo"
+  description="Cómo pasamos de enterrar a nuestros muertos en comunidad a no hablar de la muerte: una línea del tiempo del tabú, de la prehistoria a los Death Cafe."
+>
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <a href="/recursos/" class="text-sm font-medium text-olive hover:text-olive-dark">
+      ← Todos los recursos
+    </a>
+
+    <h1 class="mt-4 font-serif-display text-3xl font-semibold text-ink sm:text-4xl">
+      El tabú de la muerte: una línea del tiempo
+    </h1>
+
+    <div class="mt-8">
+      <ResourceSectionNav />
+    </div>
+
+    <div class="mt-10 space-y-4 text-ink-soft">
+      <p>
+        Un tabú es algo de lo que no se habla, o de lo que se habla en voz
+        baja. Con la muerte pasa justo eso. Pero no siempre fue así:
+        el silencio de hoy es una costumbre más reciente de lo que parece.
+      </p>
+      <p>
+        Esta es una línea del tiempo, simplificada, de cómo llegamos hasta
+        aquí.
+      </p>
+    </div>
+
+    <Timeline>
+      <TimelineItem year="Antigüedad" title="La muerte como parte de la vida">
+        <p>
+          En Egipto se preparaba el viaje al más allá con todo detalle. En
+          Mesoamérica, los mexicas creían que el destino de cada persona en
+          el <strong class="text-ink">Mictlán</strong> dependía de cómo había
+          muerto. Hablar de la muerte era hablar de la vida.
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="Siglos XIV y XV" title="La peste y el arte de morir bien">
+        <p>
+          La peste negra (desde 1347) mató a millones de personas en Europa.
+          La muerte estaba en todos lados, y la cultura respondió con ella a
+          la vista: la <em>danza macabra</em>, el <em>memento mori</em> ("recuerda
+          que vas a morir") y las <em>Ars moriendi</em>, manuales del siglo XV
+          que enseñaban a morir bien. Se hablaba de la muerte
+          abiertamente, aunque desde el miedo y la religión.
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="Siglo XIX" title="Se muere en casa, con luto visible">
+        <p>
+          La gente solía morir en casa, rodeada de su familia, y el duelo se
+          mostraba: ropa negra, periodos de luto, rituales. Según el
+          antropólogo Geoffrey Gorer, en esa época la muerte aún era tema de
+          conversación; era el sexo lo que no se mencionaba.
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="Siglo XX" title="La muerte se muda al hospital">
+        <p>
+          Con la medicina moderna, morir pasó de la casa al hospital y
+          cuidar a los muertos pasó a manos de profesionales. La muerte
+          dejó de verse de cerca en la vida diaria.
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="1955" title='"La pornografía de la muerte"'>
+        <p>
+          Gorer publica un ensayo con ese título. Su idea: el tabú no
+          desapareció, <strong class="text-ink">cambió de lugar</strong>.
+          Lo que antes se callaba sobre el sexo, ahora se callaba sobre la
+          muerte, y el duelo se volvió algo privado y casi invisible.
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="1967–1973" title="Se empieza a romper el silencio">
+        <p>
+          En 1967, Cicely Saunders abre en Londres el St Christopher's
+          Hospice, base del movimiento moderno de cuidados paliativos. En
+          1969, Elisabeth Kübler-Ross publica{" "}
+          <em>Sobre la muerte y los moribundos</em>, que insiste en
+          escuchar a quien se está muriendo. En 1973, Ernest Becker publica{" "}
+          <em>La negación de la muerte</em>, que sostiene que gran parte de
+          lo que hacemos es una forma de huir de ella.
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="Años 2000–2011" title="Nacen los cafés sobre la muerte">
+        <p>
+          En Suiza, Bernard Crettaz organiza los primeros <em>cafés mortels</em>.
+          En 2011, Jon Underwood abre el primer Death Cafe en Londres. La
+          propuesta es simple: té, pastel y una conversación honesta.{" "}
+          <a href="/origen/" class="font-semibold text-olive hover:text-olive-dark">Lee la historia completa →</a>
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="2008" title="México: una fiesta y una ley">
+        <p>
+          Ese año, la UNESCO reconoce el
+          <strong class="text-ink"> Día de Muertos</strong> como Patrimonio
+          Cultural Inmaterial de la Humanidad, y la Ciudad de México aprueba
+          su Ley de Voluntad Anticipada. Aquí convive una gran tradición
+          para recordar a quienes ya murieron con poca costumbre de hablar de
+          nuestra propia muerte: qué queremos, qué dejamos y cómo queremos
+          que nos cuiden.
+          <a href="/recursos/voluntad-anticipada/" class="font-semibold text-olive hover:text-olive-dark">Voluntad anticipada →</a>
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="Años recientes" title="México: la muerte se ve, pero no se habla">
+        <p>
+          La violencia y las desapariciones hacen que las noticias de muerte
+          sean parte de la vida diaria. Verlas tanto no nos acerca a la
+          muerte: muchas veces nos protege de sentirla, porque se vuelve un
+          número y no una persona. Y quienes viven un duelo por violencia o
+          por una desaparición suelen cargarlo en silencio, sin cuerpo, sin
+          justicia y sin dónde hablarlo.
+          <a href="/recursos/duelo/duelos-no-reconocidos/" class="font-semibold text-olive hover:text-olive-dark">Duelos no reconocidos →</a>
+        </p>
+      </TimelineItem>
+
+      <TimelineItem year="Hoy" title="Volver a la conversación" isLast>
+        <p>
+          Hablar de la muerte no la acerca, y callarla no nos protege. Los
+          Death Cafe, incluidos los de Death Cafe Nómada, son una forma de
+          devolverle a la muerte un lugar en la mesa: sin guión, sin
+          consejos, solo personas escuchándose.
+        </p>
+      </TimelineItem>
+    </Timeline>
+
+    <div class="mt-10 rounded-2xl border border-sand bg-paper p-6">
+      <h2 class="font-serif-display text-lg font-semibold text-ink">Para seguir leyendo</h2>
+      <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
+        <li>
+          <a href="/recursos/duelo/" class="font-semibold text-olive hover:text-olive-dark">Duelo</a>:
+          qué decir y qué pasa cuando un duelo no se trabaja.
+        </li>
+        <li>
+          <a href="/recursos/libros/" class="font-semibold text-olive hover:text-olive-dark">Libros recomendados</a>
+        </li>
+        <li>
+          <a href="https://ich.unesco.org/es/RL/dia-de-muertos-00054" target="_blank" rel="noopener noreferrer" class="font-semibold text-olive hover:text-olive-dark">
+            UNESCO: Día de Muertos ↗
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</BaseLayout>
