@@ -1,9 +1,9 @@
 {
-  "name": "Cholula",
+  "name": "Cholula y Puebla",
   "state": "Puebla",
   "status": "activa",
-  "shortDescription": "Nuestra primera sede. Cholula nos recibió con sus campanas y su calma de pueblo.",
-  "howToArrive": "Nos reunimos en Los libros de Sophie (C. 4 Pte. 311-A, San Miguel, Colonia Centro, 72810 San Andrés Cholula, Pue.), a unos minutos caminando del Zócalo. Si vienes de Puebla capital, puedes tomar una combi con ruta a Cholula desde la 11 Norte, o un Uber/taxi (~20-25 min desde el centro de Puebla). Hay estacionamiento en calles aledañas.",
+  "shortDescription": "Nuestra primera sede. Empezamos en Cholula, con sus campanas y su calma de pueblo, y ahora también nos reunimos en Puebla capital.",
+  "howToArrive": "Alternamos entre dos espacios. En Cholula nos reunimos en Los libros de Sophie (C. 4 Pte. 311-A, San Miguel, Colonia Centro, 72810 San Andrés Cholula, Pue.), a unos minutos caminando del Zócalo. En Puebla capital, en Terraformar Librespacio cultural (C. 15 Sur 904, Barrio de Santiago, 72410 Heroica Puebla de Zaragoza, Pue.). Cada encuentro indica el lugar y tiene su enlace a Google Maps. Entre Puebla y Cholula hay unos 20-25 min en Uber/taxi, o combi con ruta a Cholula desde la 11 Norte.",
   "mapEmbedUrl": "https://www.google.com/maps?q=Los+libros+de+Sophie,+San+Andr%C3%A9s+Cholula,+Puebla&output=embed",
   "heroImage": "/images/cities/cholula-placeholder.jpg",
   "isPrimary": true

@@ -17,7 +17,11 @@ const featured = upcoming[0];
 
 const city = featured ? cities.find((c) => c.id === featured.data.citySlug) : undefined;
 
-const cityLabel = city ? `${city.data.name.toLowerCase()}, ${city.data.state.toLowerCase()}` : null;
+const cityLabel = city
+  ? city.data.name.includes(city.data.state)
+    ? city.data.name.toLowerCase()
+    : `${city.data.name.toLowerCase()}, ${city.data.state.toLowerCase()}`
+  : null;
 ---
 
 <section id="proximo-encuentro" class="border-b border-sand bg-cream">
